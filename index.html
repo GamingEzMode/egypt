@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Travel With me</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <form action="">
+            <h1> prepare your next trip with me</h1>
+            <p>Please take a moment to get in touch, i will get back to you shortly</p>
+            <div>
+                <div>
+                    <label for="name">Full name</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter uesrname">
+
+                </div>
+                <div>
+                    <label for="the-email">Email address</label>
+                    <input type="text" id="the-email" mail="name" required placeholder="Enter your Email address">
+                </div>
+                 <div>
+                    <label for="phone">phone number</label>
+                    <input type="number" id="the-phone" mail="name" required placeholder="Enter your phone number">
+                </div>
+                <div>
+                    <label for="gender">gender</label>
+                    <input type="radio" name="Male" id="Male">
+                    <input type="radio" name="Female" id="Female">
+                </div>
+
+                <div>
+                    <label for="date">Arriving date</label>
+                    <input type="date" id="date" name="date">   
+                </div>
+                <div>
+                    <label for="file">Passport</label>
+                    <input type="file" name="file" id="file" required placeholder="insert a picture of your Passport">
+                </div>
+                <div>
+                    <label for="cities">where would you like to travel?</label>
+                    <select name="cities" id="cities">
+                        <option value="">choose one</option>
+                        <option value="">cairo</option>
+                        <option value="">Alex</option>
+                        <option value="">luxor</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="">please check on that services that you need</label>
+                    <div>
+                        <input type="checkbox" name="airline" id="airline">
+                        <label for="airline" class="airline">Airline tickets</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" name="rentel-car" id="rentel-car">
+                        <label for="rentel-car" class="rentel-car">Rentel car</label>
+                    </div>
+                </div>
+            </div>
+            <input type="submit" value="submit">
+            <input type="reset" value="reset">
+        </form>
+    </body>
+</html>
